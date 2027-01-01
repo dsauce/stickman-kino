@@ -61,8 +61,8 @@
     "hyperframes": "0.8.43"
   },
   "devDependencies": {
-    "@fontsource/caveat": "^5.0.0",
-    "@fontsource/inter": "^5.0.0",
-    "@fontsource/permanent-marker": "^5.0.0"
+    "@fontsource/caveat": "^6.0.1",
+    "@fontsource/inter": "^6.0.1",
+    "@fontsource/permanent-marker": "^6.0.0"
   }
 }
